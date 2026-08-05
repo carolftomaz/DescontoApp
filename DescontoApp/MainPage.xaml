@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+  
+     <ContentPage     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+                        xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                        x:Class="DescontoApp.MainPage"
+                        BackgroundColor="LightGray">
+
+    <ScrollView>
+        <VerticalStackLayout>  
+            
+            <Label Text="Cálculo do Desconto" FontSize="Large"
+                 HorizontalTextAlignment="Center" Margin="0,0,0,20"/>
+
+            <Label Text="Digite o valor do produto % :" FontSize="Medium"/>
+            <Entry x:Name="txPreco" Keyboard="Numeric" HorizontalOptions="Start" 
+                  MaxLength="10" WidthRequest="100" Placeholder="150,15"/>
+            
+            <Label Text="Digite o valor do produto % :" FontSize="Medium"/>
+            <Entry x:Name="txDesconto" Keyboard="Numeric" HorizontalOptions="Start" 
+                   MaxLength="10" WidthRequest="100" Placeholder="15"/> 
+           
+            <Button x:Name=" btCalcular" Text="Calcular Desconto"
+             HorizontalOptions="Center" Margin="10,0,0,0"  WidthRequest="200"
+             Clicked="btCalcular_Clicked"/>
+
+            <Label Text="Valor do Desconto R$ " FontSize="Large"
+                            TextColor="Red" FontAttributes="Bold"/>
+            <Entry x:Name=" txNovoValor" IsEnabled="False" HorizontalOptions="Start"
+             Text=""/>  
+           
+
+                
+
+
+
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
+    
